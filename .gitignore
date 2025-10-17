@@ -1,0 +1,17 @@
+# Ignorar entorno virtual
+ejer_pandas_venv/
+venv
+
+# Ignorar archivos de cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar archivos temporales del sistema
+*.swp
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos de logs
+*.log
